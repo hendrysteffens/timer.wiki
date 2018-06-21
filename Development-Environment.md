@@ -1,6 +1,8 @@
 # Fisrt
 Set the environment variables `GOROOT` and `GOPATH`. For example:
+
 GOROOT = `/home/{your user}/Programs/go/bin` -> go bin path
+
 GOPATH = `/workspaces/go` -> go sources path
 
 # After
